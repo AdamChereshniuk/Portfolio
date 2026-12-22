@@ -18,14 +18,13 @@ export const Navbar = () => {
 
 					<ul className="nav-list">
 						<li className="nav-list__item">
-							<NavLink className={() => window.location.pathname == "/Portfolio/" ? activeLink : normalLink} to="/Portfolio/">Главная</NavLink>
-						</li>
-
-						<li className="nav-list__item">
 							<NavLink className={() => window.location.pathname.includes("projects") ? activeLink : normalLink} to="/Portfolio/projects">Проекты</NavLink>
 						</li>
 						<li className="nav-list__item">
 							<NavLink className={() => window.location.pathname.includes("contacts") ? activeLink : normalLink} to="/Portfolio/contacts">Контакты</NavLink>
+						</li>
+						<li className="nav-list__item">
+							<NavLink className={() => window.location.pathname.includes("documents") ? activeLink : normalLink} to="/Portfolio/documents">Сертификаты</NavLink>
 						</li>
 					</ul>
 				</div>

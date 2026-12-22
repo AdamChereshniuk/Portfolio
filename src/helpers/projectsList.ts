@@ -16,12 +16,6 @@ import spotify_cloneBig from "./../img/projects/spotify_clone.jpg";
 import meals_app from "./../img/projects/meals_app.jpg";
 import meals_appBig from "./../img/projects/meals_app.jpg";
 
-import foodi from "./../img/projects/foodi.jpg";
-import foodiBig from "./../img/projects/foodi.jpg";
-
-import super_print from "./../img/projects/super_print.png";
-import super_printBig from "./../img/projects/super_print.png";
-
 import evclid from "./../img/projects/evclid.png";
 import evclidBig from "./../img/projects/evclid.png";
 
@@ -30,9 +24,6 @@ import pionerBig from "./../img/projects/pioner.png";
 
 import fromboard_delivery from "./../img/projects/fromboard_delivery.png";
 import fromboard_deliveryBig from "./../img/projects/fromboard_delivery.png";
-
-import amberkava from "./../img/projects/amberkava.png";
-import amberkavaBig from "./../img/projects/amberkava.png";
 
 import leader_classic from "./../img/projects/leader_classic.png";
 import leader_classicBig from "./../img/projects/leader_classic.png";
@@ -52,20 +43,46 @@ import email_to_businessBig from "./../img/projects/email_to_business.png";
 import turkomanda from "./../img/projects/turkomanda.png";
 import turkomandaBig from "./../img/projects/turkomanda.png";
 
-import recipes_app from "./../img/projects/recipes_app.png";
-import recipes_appBig from "./../img/projects/recipes_app.png";
+// import recipes_app from "./../img/projects/recipes_app.png";
+// import recipes_appBig from "./../img/projects/recipes_app.png";
 
 import all_for_investor from "./../img/projects/all_for_investor.png";
 import all_for_investorBig from "./../img/projects/all_for_investor.png";
 
-import cakes from "./../img/projects/cakes.png";
-import cakesBig from "./../img/projects/cakes.png";
-
-import no_photo from "./../img/projects/no_photo.webp";
-import no_photoBig from "./../img/projects/no_photo.webp";
-
 import crm_react from "./../img/projects/crm_react.png";
 import crm_reactBig from "./../img/projects/crm_react.png";
+
+import lawyer from "./../img/projects/lawyer.png";
+import lawyerBig from "./../img/projects/lawyer.png";
+
+import simple from "./../img/projects/simple.png";
+import simpleBig from "./../img/projects/simple.png";
+
+import rumTibet from "./../img/projects/rumTibet.png";
+import rumTibetBig from "./../img/projects/rumTibet.png";
+
+import todo_list from "./../img/projects/todo_list.png";
+import todo_listBig from "./../img/projects/todo_list.png";
+
+import panto from "./../img/projects/panto.png";
+import pantoBig from "./../img/projects/panto.png";
+
+import cheffest from "./../img/projects/cheffest.png";
+import cheffestBig from "./../img/projects/cheffest.png";
+
+import zaymberu from "./../img/projects/zaymberu.png";
+import zaymberuBig from "./../img/projects/zaymberu.png";
+
+import gravity from "./../img/projects/gravity.png";
+import gravityBig from "./../img/projects/gravity.png";
+
+import englishMan from "./../img/projects/englishMan.png";
+import englishManBig from "./../img/projects/englishMan.png";
+
+import rich_play from "./../img/projects/rich_play.png";
+
+import in_work from "./../img/projects/in_work.png";
+import in_workBig from "./../img/projects/in_work.png";
 
 export const projects: Project[] = [
 	// Html & Css & Js
@@ -83,7 +100,7 @@ export const projects: Project[] = [
 	{
 		id: "htmlCssJs-2",
 		title: "Realtime Weather App",
-		description: "Одностраничное приложение для просмтора погоды по городам с реальными данными.",
+		description: "Одностраничное приложение для просмотра погоды по городам с реальными данными.",
 		skills: "JavaScript, API",
 		tab: "HTML & CSS & JS",
 		img: realtime_weather_app,
@@ -105,7 +122,7 @@ export const projects: Project[] = [
 	{
 		id: "htmlCssJs-4",
 		title: "Loft House",
-		description: "Одностраничный сайт, созданные для обзора жилого района.",
+		description: "Одностраничный сайт, созданный для обзора жилого района.",
 		skills: "HTML & CSS, Figma",
 		tab: "HTML & CSS & JS",
 		img: loft_house,
@@ -138,7 +155,7 @@ export const projects: Project[] = [
 	{
 		id: "htmlCssJs-7",
 		title: "FromBoard Delivery",
-		description: "Одностраничный сайт картинной галереи.",
+		description: "Одностраничный сайт компании по доставке вещей из-за границы.",
 		skills: "HTML, CSS, Figma",
 		tab: "HTML & CSS & JS",
 		img: fromboard_delivery,
@@ -149,7 +166,7 @@ export const projects: Project[] = [
 	{
 		id: "htmlCssJs-8",
 		title: "Leader CLassic",
-		description: "Одностраничный сайт инвестиционного брокера",
+		description: "Одностраничный сайт инвестиционного брокера.",
 		skills: "HTML, CSS, JS, Figma",
 		tab: "HTML & CSS & JS",
 		img: leader_classic,
@@ -160,7 +177,7 @@ export const projects: Project[] = [
 	{
 		id: "htmlCssJs-9",
 		title: "InkHouse",
-		description: "Одностраничный сайт по продаже картин.",
+		description: "Одностраничный сайт по продаже картин с имитацией оплаты.",
 		skills: "HTML, CSS, Figma",
 		tab: "HTML & CSS & JS",
 		img: ink_house,
@@ -193,7 +210,7 @@ export const projects: Project[] = [
 	{
 		id: "htmlCssJs-12",
 		title: "TurKomanda",
-		description: "Проект с фриланс-биржи Kwork. Одностраничный сайт агенства по подбору туров. Ссылка на заказ: https://kwork.ru/track?id=52589946",
+		description: "Проект с фриланс-биржи Kwork. Одностраничный сайт агенства по подбору туров.",
 		skills: "HTML, CSS, Figma",
 		tab: "HTML & CSS & JS",
 		img: turkomanda,
@@ -201,6 +218,72 @@ export const projects: Project[] = [
 		gitHubLink: "https://github.com/AdamChereshniuk/TurKomanda",
 		liveSiteLink: "https://adamchereshniuk.github.io/TurKomanda/",
 		fromFreelance: true,
+	},
+	{
+		id: "htmlCssJs-13",
+		title: "Правозащитник",
+		description: "Одностраничный сайт юридической компании.",
+		skills: "HTML, CSS, Figma",
+		tab: "HTML & CSS & JS",
+		img: lawyer,
+		imgBig: lawyerBig,
+		gitHubLink: "https://github.com/AdamChereshniuk/Lawyer",
+		liveSiteLink: "https://adamchereshniuk.github.io/Lawyer/",
+	},
+	{
+		id: "htmlCssJs-14",
+		title: "Simple",
+		description: "Одностраничный сайт компании Simple.",
+		skills: "HTML, CSS, Figma",
+		tab: "HTML & CSS & JS",
+		img: simple,
+		imgBig: simpleBig,
+		gitHubLink: "https://github.com/AdamChereshniuk/Simple",
+		liveSiteLink: "https://adamchereshniuk.github.io/Simple/",
+	},
+	{
+		id: "htmlCssJs-15",
+		title: "РумТибет",
+		description: "Одностраничный сайт компании по подбору туров в горы.",
+		skills: "HTML, CSS, Figma",
+		tab: "HTML & CSS & JS",
+		img: rumTibet,
+		imgBig: rumTibetBig,
+		gitHubLink: "https://github.com/AdamChereshniuk/RumTibet",
+		liveSiteLink: "https://adamchereshniuk.github.io/RumTibet/",
+	},
+	{
+		id: "htmlCssJs-16",
+		title: "Panto",
+		description: "Одностраничный десктопный сайт магазина мебели.",
+		skills: "HTML, CSS, Figma",
+		tab: "HTML & CSS & JS",
+		img: panto,
+		imgBig: pantoBig,
+		gitHubLink: "https://github.com/AdamChereshniuk/Panto",
+		liveSiteLink: "https://adamchereshniuk.github.io/Panto/",
+	},
+	{
+		id: "htmlCssJs-17",
+		title: "Cheffest",
+		description: "Одностраничный сайт фастфуд-ресторана.",
+		skills: "HTML, CSS, Figma",
+		tab: "HTML & CSS & JS",
+		img: cheffest,
+		imgBig: cheffestBig,
+		gitHubLink: "https://github.com/AdamChereshniuk/Cheffest",
+		liveSiteLink: "https://adamchereshniuk.github.io/Cheffest/",
+	},
+	{
+		id: "htmlCssJs-18",
+		title: "Gravity",
+		description: "Одностраничный десктопный сайт компании Gravity.",
+		skills: "HTML, CSS, Figma",
+		tab: "HTML & CSS & JS",
+		img: gravity,
+		imgBig: gravityBig,
+		gitHubLink: "https://github.com/AdamChereshniuk/Gravity",
+		liveSiteLink: "https://adamchereshniuk.github.io/Gravity/",
 	},
 
 	// React
@@ -214,6 +297,7 @@ export const projects: Project[] = [
 		imgBig: vk_marusyaBig,
 		gitHubLink: "https://github.com/adamchereshniuk/VK-Marusya",
 		liveSiteLink: "https://adamchereshniuk.github.io/VK-Marusya/",
+		fromFreelance: true,
 	},
 	{
 		id: "react-2",
@@ -239,17 +323,28 @@ export const projects: Project[] = [
 	},
 	{
 		id: "react-4",
+		title: "PicVault",
+		description: "Фотохостинг для загрузки, хранения и просмотра изображений.",
+		skills: "ReactJS, SASS, TypeScript, Vite",
+		tab: "ReactJS",
+		img: in_work,
+		imgBig: in_workBig,
+		teamProject: true,
+		fromFreelance: true,
+	},
+	{
+		id: "react-5",
 		title: "Recipes App",
 		description: "Одностраничный десктопный сайт-блог рецептов.",
 		skills: "ReactJS, SASS, TypeScript, Vite, Pinia, Supabase",
 		tab: "ReactJS",
-		img: recipes_app,
-		imgBig: recipes_appBig,
-		gitHubLink: "https://github.com/AdamChereshniuk/Recipes-App",
-		liveSiteLink: "https://adamchereshniuk.github.io/Recipes-App/Recipes-App/",
+		img: in_work,
+		imgBig: in_workBig,
+		// gitHubLink: "https://github.com/AdamChereshniuk/Recipes-App",
+		// liveSiteLink: "https://adamchereshniuk.github.io/Recipes-App/Recipes-App/",
 	},
 	{
-		id: "react-5",
+		id: "react-6",
 		title: "CRM",
 		description: "Десктопная CRM-система для управления заказами.",
 		skills: "ReactJS, SASS, TypeScript, Vite, Supabase",
@@ -260,7 +355,7 @@ export const projects: Project[] = [
 		liveSiteLink: "https://adamchereshniuk.github.io/CRM-React/",
 	},
 	{
-		id: "react-6",
+		id: "react-7",
 		title: "Все для инвестора",
 		description: "Десктопный сервис с полезными функциями для инвесторов.",
 		skills: "ReactJS, TypeScript, Vite, T-Invest API",
@@ -270,56 +365,60 @@ export const projects: Project[] = [
 		gitHubLink: "https://github.com/AdamChereshniuk/All-For-Investor",
 		liveSiteLink: "https://adamchereshniuk.github.io/All-For-Investor/",
 	},
+	{
+		id: "react-8",
+		title: "ToDo List",
+		description: "Десктопный сервис для ведения задач.",
+		skills: "ReactJS, SASS, TypeScript, Vite, Supabase",
+		tab: "ReactJS",
+		img: todo_list,
+		imgBig: todo_listBig,
+		gitHubLink: "https://github.com/AdamChereshniuk/Todo-List",
+		liveSiteLink: "https://adamchereshniuk.github.io/Todo-List/",
+	},
+	{
+		id: "react-9",
+		title: "КудаУгодно",
+		description: "Веб-приложение для проверки готовности к путешествию.",
+		skills: "ReactJS, SASS, TypeScript, Vite",
+		tab: "ReactJS",
+		img: in_work,
+		imgBig: in_workBig,
+		teamProject: true,
+		fromFreelance: true,
+	},
 
-	// WordPress
+	// Vibecoding
 	{
-		id: "wordpress-1",
-		title: "Amberkava",
-		description: "Многостраничный сайт компании Amberkava.",
-		skills: "WordPress, Elementor",
-		tab: "WordPress",
-		img: amberkava,
-		imgBig: amberkavaBig,
-		liveSiteLink: "https://amberkava.22web.org/wp/",
+		id: "vibecoding-1",
+		title: "ЗаймБеру",
+		description: "Многостраничный сайт компании ЗаймБеру.",
+		skills: "Архитект AI",
+		tab: "Vibecoding",
+		img: zaymberu,
+		imgBig: zaymberuBig,
+		liveSiteLink: "https://zaymberu.arkhitekt.site",
+		multipages: true,
 	},
 	{
-		id: "wordpress-2",
-		title: "Cakes",
-		description: "Одностраничный сайт магазина пирожных.",
-		skills: "WordPress, Elementor",
-		tab: "WordPress",
-		img: cakes,
-		imgBig: cakesBig,
-		liveSiteLink: "https://cakes.22web.org/",
+		id: "vibecoding-2",
+		title: "EnglishMan",
+		description: "Одностраничный сайт языковой школы EnglishMan.",
+		skills: "Poehali AI",
+		tab: "Vibecoding",
+		img: englishMan,
+		imgBig: englishManBig,
+		liveSiteLink: "https://language-school-site.poehali.ws/",
 	},
 	{
-		id: "wordpress-3",
-		title: "Organic Food (в работе)",
-		description: "Одностраничный сайт ресторана.",
-		skills: "WordPress, Elementor",
-		tab: "WordPress",
-		img: no_photo,
-		imgBig: no_photoBig,
-	},
-	{
-		id: "wordpress-4",
-		title: "SuperPrint",
-		description: "Многостраничный сайт магазина одежды и аксессуаров.",
-		skills: "WordPress, WooCommerce",
-		tab: "WordPress",
-		img: super_print,
-		imgBig: super_printBig,
-		liveSiteLink: "https://adamchereshniuk.byethost4.com/?i=1",
-	},
-	{
-		id: "wordpress-5",
-		title: "Foodi",
-		description: "Одностраничный сайт ресторана Foodi.",
-		skills: "WordPress, Elementor",
-		tab: "WordPress",
-		img: foodi,
-		imgBig: foodiBig,
-		liveSiteLink: "http://adamcher.atwebpages.com/#",
+		id: "vibecoding-3",
+		title: "RichPlay",
+		description: "Одностраничный интернет-магазин игрушек.",
+		skills: "Bobro.io",
+		tab: "Vibecoding",
+		img: rich_play,
+		imgBig: rich_play,
+		liveSiteLink: "https://project-6bhsd04kwj.bobr0.site/",
 	},
 ];
 
@@ -334,4 +433,7 @@ export interface Project {
 	gitHubLink?: string,
 	liveSiteLink?: string,
 	fromFreelance?: boolean,
+	teamProject?: boolean,
+	bigProject?: boolean,
+	multipages?: boolean,
 };

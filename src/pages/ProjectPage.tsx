@@ -5,7 +5,7 @@ import { projects } from "../helpers/projectsList";
 export const ProjectPage = () => {
     const id = window.location.pathname.replace("/Portfolio/project/", "");
 	const project = projects.filter(project => project.id === id)[0];
-	document.title = `Проект ${project.title}`;
+	document.title = `Портфолио | Проект ${project.title}`;
 	
     return (
 		<main className="section">
@@ -23,7 +23,7 @@ export const ProjectPage = () => {
 
 					<div className="project-details__btns">
 						{project.gitHubLink && <BtnGitHub link={project.gitHubLink} />}
-						<BtnLiveSite link={project?.liveSiteLink || ""} />
+						{project.liveSiteLink && <BtnLiveSite link={project.liveSiteLink || ""} />}
 					</div>
 				</div>
 			</div>

@@ -23,7 +23,7 @@
 }
 
 .header__title strong {
-	font-size: 60px;
+	font-size: 50px;
 	font-weight: 700;
 }
 
@@ -40,4 +40,10 @@
 
 .header__text p + p {
 	margin-top: 0.5em;
+}
+
+.header__btns {
+	display: flex;
+	align-items: stretch;
+	gap: 20px;
 }

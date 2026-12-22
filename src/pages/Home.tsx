@@ -1,7 +1,7 @@
 import { Header } from "../components/Header/Header";
 
 export const Home = () => {
-    document.title = "Главная";
+    document.title = "Портфолио | Адам Черешнюк";
 
     return (
 		<>
